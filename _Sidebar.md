@@ -1,0 +1,23 @@
+**English**
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Chance cards](Chance-Cards)
+- [Treasure wheel](Treasure-Wheel)
+- [Hand out loot](Hand-out-Loot)
+- [Gacha log](Gacha-Log)
+- [Prizes & item tables](Prizes-and-Item-Tables)
+- [Settings (gacha manager)](Settings)
+- [FAQ](FAQ)
+- [Macros & API](Macros-and-API)
+
+**한국어**
+- [안내](한국어-안내)
+- [시작하기](시작하기)
+- [기회 카드](기회-카드)
+- [보물 룰렛](보물-룰렛)
+- [전리품 나누기](전리품-나누기)
+- [가챠 기록](가챠-기록)
+- [보상과 품목 표](보상과-품목-표)
+- [설정 (가챠 관리)](설정)
+- [자주 묻는 질문](자주-묻는-질문)
+- [매크로와 API](매크로와-API)
